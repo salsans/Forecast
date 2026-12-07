@@ -1,0 +1,14 @@
+{
+    "name": "app/forecast-system",
+    "description": "Sistem Pembacaan Forecast Customer (CodeIgniter 4 MVC)",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "phpoffice/phpspreadsheet": "^5.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform": { "php": "8.2.0" }
+    }
+}
